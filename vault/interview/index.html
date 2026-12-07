@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>25 cybersecurity interview questions (with answers) · GeekSecurity</title>
+<meta name="description" content="The 25 questions SOC analyst and cybersecurity fresher interviews actually ask, with short answers and what to say. Free, from @geeksecurity_.">
+<meta name="theme-color" content="#120e0d">
+<link rel="canonical" href="https://geeksecurity.in/vault/interview/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://geeksecurity.in/vault/interview/">
+<meta property="og:title" content="25 cybersecurity interview questions, with answers">
+<meta property="og:description" content="SOC analyst / fresher interview prep. Free, from @geeksecurity_.">
+<meta property="og:image" content="https://geeksecurity.in/assets/og.png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<style>
+.v-top{display:flex;align-items:center;gap:12px;height:64px}
+.v-top a{text-decoration:none;display:flex;align-items:center;gap:10px;font-weight:700}
+.v-top img{width:36px;height:36px;border-radius:50%;box-shadow:0 0 0 2px var(--accent)}
+.v-hero{padding:40px 0 24px}
+.v-hero h1{font-size:clamp(36px,7vw,64px);line-height:1.02;font-weight:800;letter-spacing:-.03em}
+.v-hero h1 em{font-style:normal;color:var(--accent)}
+.v-hero p{color:var(--text-2);max-width:640px;margin-top:16px;font-size:17px;line-height:26px}
+.v-tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.sec{margin:36px 0 0}
+.sec h2{margin-bottom:4px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-top:10px;overflow:hidden}
+.q summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:flex-start;padding:18px 20px}
+.q summary::-webkit-details-marker{display:none}
+.q .n{font-family:var(--mono);font-weight:700;color:var(--accent-ink);flex:none;padding-top:2px}
+.q .t{font-weight:700;font-size:17px;line-height:24px;flex:1}
+.q .pl{font-weight:800;font-size:22px;line-height:22px;color:var(--text-3);transition:transform .2s var(--ease)}
+.q[open] .pl{transform:rotate(45deg)}
+.q[open]{border-color:var(--line-2)}
+.q .a{padding:0 20px 20px 66px;color:var(--text-2);font-size:16px;line-height:25px}
+.q .tip{margin-top:12px;padding:10px 14px;border-radius:10px;background:rgba(62,207,142,.08);border:1px solid rgba(62,207,142,.25);color:var(--text)}
+.q .tip b{color:var(--ok)}
+.v-box{margin:48px 0;padding:28px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.v-box h3{font-size:22px;font-weight:800;margin-bottom:8px}
+.v-box p{color:var(--text-2)}
+.v-box ul{margin:12px 0 0 18px;color:var(--text-2)}
+.v-box li{margin-top:6px}
+.v-box a{color:var(--accent-ink);font-weight:700}
+.v-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.v-foot{padding:32px 0 60px;color:var(--text-3);font-size:14px}
+@media (max-width:600px){.q .a{padding-left:20px}}
+@media print{.v-tools,.v-cta,.v-top{display:none} .q .a{display:block} body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="v-top"><a href="/"><img src="/assets/avatar.jpg" alt="">GeekSecurity</a></div>
+  <header class="v-hero">
+    <span class="tag">Free vault · Interview prep</span>
+    <h1>25 cybersecurity interview questions they <em>actually</em> ask.</h1>
+    <p>For SOC analyst and fresher cybersecurity roles. Tap a question to see a short answer and the line that makes you stand out. Say it in your own words. Interviewers can tell when you've memorised it.</p>
+    <div class="v-tools">
+      <button class="btn btn-sm" id="open-all" type="button">Open all answers</button>
+      <button class="btn btn-sm" id="print" type="button">Save as PDF</button>
+    </div>
+  </header>
+  <section class="sec"><h2><span class="tag">Basics</span></h2><details class="q" id="q1"><summary><span class="n">Q01</span><span class="t">What is the CIA triad?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>Confidentiality (only the right people can read the data), Integrity (nobody can change it without it being noticed) and Availability (it&#x27;s there when it&#x27;s needed). Every control protects at least one of the three. Example: encryption protects confidentiality, hashes check integrity, backups and DDoS protection keep availability.</p><p class="tip"><b>Say this:</b> Give one real example per letter. That&#x27;s what separates you from the textbook answer.</p></div></details><details class="q" id="q2"><summary><span class="n">Q02</span><span class="t">Vulnerability vs threat vs risk?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>A vulnerability is a weakness (an unpatched server). A threat is something that could exploit it (a ransomware gang). Risk is the chance it happens times the damage if it does. You lower risk by fixing the weakness, reducing exposure, or reducing the impact.</p><p class="tip"><b>Say this:</b> Say &quot;risk = likelihood × impact&quot;.</p></div></details><details class="q" id="q3"><summary><span class="n">Q03</span><span class="t">IDS vs IPS?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>An IDS (Intrusion Detection System) watches traffic and raises an alert. An IPS (Intrusion Prevention System) sits inline and can block the traffic too. An IPS can also block legitimate traffic by mistake, so rules are tuned carefully before blocking is turned on.</p><p class="tip"><b>Say this:</b> Name one: Snort or Suricata can run as either.</p></div></details><details class="q" id="q4"><summary><span class="n">Q04</span><span class="t">What is defence in depth?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>Several layers of security, so one failure doesn&#x27;t mean a breach: firewall, MFA, endpoint protection (EDR), patching, least privilege, logging and backups. An attacker has to beat every layer.</p></div></details><details class="q" id="q5"><summary><span class="n">Q05</span><span class="t">What is the principle of least privilege?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>Every user, service and app gets only the access it needs to do its job, for only as long as it needs it. If an account is stolen, the attacker gets that small slice of access, not everything.</p><p class="tip"><b>Say this:</b> Mention admin accounts: separate admin and daily-use accounts.</p></div></details><details class="q" id="q6"><summary><span class="n">Q06</span><span class="t">What is zero trust?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>&quot;Never trust, always verify.&quot; Being inside the office network doesn&#x27;t make a user or device trusted. Every request is checked for identity, device health and context, and gets least-privilege access.</p></div></details></section><section class="sec"><h2><span class="tag">Networking</span></h2><details class="q" id="q7"><summary><span class="n">Q07</span><span class="t">TCP vs UDP?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>TCP is connection-based and reliable: handshake, ordered delivery, retransmission (web, email, SSH). UDP sends without a connection or delivery guarantee, which makes it faster (DNS lookups, video calls, gaming).</p></div></details><details class="q" id="q8"><summary><span class="n">Q08</span><span class="t">Explain the TCP three-way handshake.</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>The client sends SYN, the server replies SYN-ACK, the client replies ACK, and the connection is open. A SYN flood attack sends lots of SYNs and never sends the final ACK, filling the server&#x27;s queue of half-open connections.</p><p class="tip"><b>Say this:</b> Bring up the SYN flood yourself. It shows you think like a defender.</p></div></details><details class="q" id="q9"><summary><span class="n">Q09</span><span class="t">What happens when you type google.com and hit Enter?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>The browser checks its cache, then asks DNS for the IP address. It opens a TCP connection to port 443 and does a TLS handshake (checks the certificate, agrees on keys). It sends an HTTP request, gets the response and renders the page.</p><p class="tip"><b>Say this:</b> The classic. Walk through it in order: DNS → TCP → TLS → HTTP → render.</p></div></details><details class="q" id="q10"><summary><span class="n">Q10</span><span class="t">Ports 22, 53, 80, 443, 3389?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>22 SSH, 53 DNS, 80 HTTP, 443 HTTPS, 3389 RDP (Windows Remote Desktop). Also worth knowing: 21 FTP, 23 Telnet, 25 SMTP, 445 SMB. RDP or SMB open to the internet is a red flag.</p></div></details><details class="q" id="q11"><summary><span class="n">Q11</span><span class="t">How does a firewall decide what to block?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>Rules are checked top to bottom on source and destination IP, port, protocol and (on next-gen firewalls) the application and user. The first matching rule wins. A good policy ends with &quot;deny everything else&quot;. Stateful firewalls also track connections, so replies to allowed traffic get through.</p></div></details></section><section class="sec"><h2><span class="tag">Crypto</span></h2><details class="q" id="q12"><summary><span class="n">Q12</span><span class="t">Symmetric vs asymmetric encryption?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>Symmetric uses one shared key to encrypt and decrypt (AES), and it&#x27;s fast. Asymmetric uses a public key and a private key (RSA, ECC), which solves sharing keys safely but is slow. HTTPS uses both: asymmetric crypto to agree on a key, then symmetric AES for the data.</p></div></details><details class="q" id="q13"><summary><span class="n">Q13</span><span class="t">Hashing vs encryption vs encoding?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>Encryption is reversible with a key (keeps data secret). Hashing is one-way, a fixed-length fingerprint (SHA-256), used to check integrity and store passwords. Encoding is reversible by anyone and isn&#x27;t security at all (Base64), it just changes the format.</p><p class="tip"><b>Say this:</b> &quot;Base64 is not encryption&quot; is the line they want to hear.</p></div></details><details class="q" id="q14"><summary><span class="n">Q14</span><span class="t">What is salting a password?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>A random value added to each password before hashing, stored next to the hash. Two people with the same password get different hashes, and precomputed rainbow tables stop working. Use slow algorithms made for passwords: bcrypt, scrypt or Argon2.</p></div></details></section><section class="sec"><h2><span class="tag">Web attacks</span></h2><details class="q" id="q15"><summary><span class="n">Q15</span><span class="t">What is SQL injection, and how do you stop it?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>User input gets mixed into a database query, so an attacker&#x27;s input changes the query (&#x27; OR 1=1 --). Fix: parameterised queries (prepared statements), plus input validation, least-privilege database accounts and a WAF as an extra layer.</p></div></details><details class="q" id="q16"><summary><span class="n">Q16</span><span class="t">What is XSS?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>Cross-site scripting: the attacker gets their JavaScript to run in another user&#x27;s browser on a trusted site (stealing sessions, acting as the user). Types: stored, reflected, DOM-based. Fix: encode output for its context, use a Content Security Policy, and HttpOnly cookies.</p></div></details><details class="q" id="q17"><summary><span class="n">Q17</span><span class="t">What is CSRF?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>Cross-site request forgery: a malicious page makes your logged-in browser send a request to another site (say, change your email) and your cookies go with it. Fix: anti-CSRF tokens, SameSite cookies, and asking for the password again on sensitive actions.</p></div></details></section><section class="sec"><h2><span class="tag">SOC on the job</span></h2><details class="q" id="q18"><summary><span class="n">Q18</span><span class="t">What does a SOC analyst actually do?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>Monitors alerts (mostly from the SIEM and EDR), triages them (real or false positive?), investigates the real ones, escalates or contains them, and documents everything. L1 triages, L2 investigates in depth, L3 hunts threats and handles major incidents.</p><p class="tip"><b>Say this:</b> Say you know the shift reality: lots of alerts, careful notes, clear handovers.</p></div></details><details class="q" id="q19"><summary><span class="n">Q19</span><span class="t">What is a SIEM?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>Security Information and Event Management: it collects logs from firewalls, servers, endpoints and cloud, normalises them, correlates events and raises alerts from detection rules. Examples: Splunk, Microsoft Sentinel, IBM QRadar, Elastic, Wazuh (free).</p><p class="tip"><b>Say this:</b> Set up Wazuh or Splunk&#x27;s free trial at home and talk about it. It beats any certificate.</p></div></details><details class="q" id="q20"><summary><span class="n">Q20</span><span class="t">False positive vs false negative?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>A false positive is an alert on harmless activity. Too many cause alert fatigue. A false negative is a real attack that raised no alert, which is the dangerous one. You tune rules to cut false positives without creating blind spots.</p></div></details><details class="q" id="q21"><summary><span class="n">Q21</span><span class="t">How would you investigate a phishing email?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>Check the headers (real sender, Return-Path, SPF/DKIM/DMARC results). Check the links and attachments in a sandbox or on VirusTotal and urlscan.io, never by clicking. Find who else got it, and who clicked. Block the sender, domain and URLs, reset any exposed passwords, then document it.</p><p class="tip"><b>Say this:</b> Walk through it step by step. This is often a live exercise.</p></div></details><details class="q" id="q22"><summary><span class="n">Q22</span><span class="t">Windows Event IDs 4624 and 4625?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>4624 is a successful logon, 4625 is a failed logon. Many 4625s followed by a 4624 for the same account suggests a brute-force attack that worked. Also good to know: 4672 (special privileges at logon), 4720 (user account created), 1102 (audit log cleared).</p></div></details><details class="q" id="q23"><summary><span class="n">Q23</span><span class="t">How do you spot a brute-force attack in logs?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>Many failed logins in a short time, from one IP against one account (brute force) or one password tried across many accounts (password spraying), often from unusual countries or at odd hours. Respond: block the IP, lock or reset the account, check for a successful login after the failures, and enforce MFA.</p></div></details><details class="q" id="q24"><summary><span class="n">Q24</span><span class="t">Cyber Kill Chain vs MITRE ATT&amp;CK?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>The Lockheed Martin Cyber Kill Chain is 7 high-level stages of an attack (recon → weaponise → deliver → exploit → install → command &amp; control → actions). MITRE ATT&amp;CK is a detailed matrix of real attacker tactics and techniques (like T1566 Phishing), used to map detections and find gaps.</p></div></details><details class="q" id="q25"><summary><span class="n">Q25</span><span class="t">Incident response steps? Ransomware hits, what first?</span><span class="pl" aria-hidden="true">+</span></summary>
+<div class="a"><p>NIST&#x27;s lifecycle: Preparation → Detection &amp; Analysis → Containment, Eradication &amp; Recovery → Post-incident lessons learned. For ransomware: isolate infected machines from the network (don&#x27;t power them off, memory is evidence), protect the backups, escalate and follow the playbook, find patient zero, then restore from clean backups.</p><p class="tip"><b>Say this:</b> &quot;Isolate, don&#x27;t switch off&quot; is the detail interviewers listen for.</p></div></details></section>
+  <div class="v-box">
+    <h3>Practise before the interview (free)</h3>
+    <ul>
+      <li>Set up a free SIEM at home: <a href="https://wazuh.com" target="_blank" rel="noopener">Wazuh</a>. Then describe what you built in the interview (Q19).</li>
+      <li>Map attacks to techniques on <a href="https://attack.mitre.org" target="_blank" rel="noopener">MITRE ATT&amp;CK</a> (Q24).</li>
+      <li>Do beginner labs in your browser on <a href="https://tryhackme.com" target="_blank" rel="noopener">TryHackMe</a>.</li>
+      <li>Check suspicious links and files on <a href="https://www.virustotal.com" target="_blank" rel="noopener">VirusTotal</a> and <a href="https://urlscan.io" target="_blank" rel="noopener">urlscan.io</a> (Q21).</li>
+    </ul>
+  </div>
+  <div class="v-box">
+    <h3>More free vaults are coming</h3>
+    <p>Roadmap, resume projects, cheat sheets, and AI security. Join the group so you don't miss them.</p>
+    <div class="v-cta">
+      <a class="btn btn-primary" href="https://chat.whatsapp.com/DaO5ZDdUS2FExU4uWKAhH0?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Join the WhatsApp group</a>
+      <a class="btn" href="https://t.me/geeksecurity" target="_blank" rel="noopener">Telegram</a>
+      <a class="btn" href="https://www.instagram.com/geeksecurity_/" target="_blank" rel="noopener">Follow @geeksecurity_</a>
+    </div>
+  </div>
+  <p class="v-foot">Made by Naitik Gupta (@geeksecurity_). Share the link with a friend who's job hunting.</p>
+</div>
+<script>
+const all=[...document.querySelectorAll('details.q')];
+document.getElementById('open-all').onclick=e=>{const open=!all.every(d=>d.open);all.forEach(d=>d.open=open);e.target.textContent=open?'Close all answers':'Open all answers';};
+document.getElementById('print').onclick=()=>{all.forEach(d=>d.open=true);window.print();};
+</script>
+</body>
+</html>
