@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>6 AI projects that get you hired (not another chatbot) · GeekSecurity free vault</title>
+<meta name="description" content="Six portfolio projects for AI engineer and AI security roles. Each one goes past a basic chatbot and links to a free official guide or open-source repo to start from.">
+<meta name="theme-color" content="#120e0d">
+<link rel="canonical" href="https://geeksecurity.in/vault/ai-projects/">
+<meta property="og:type" content="article"><meta property="og:url" content="https://geeksecurity.in/vault/ai-projects/">
+<meta property="og:title" content="6 AI projects that get you hired (not another chatbot)"><meta property="og:description" content="Six portfolio projects for AI engineer and AI security roles. Each one goes past a basic chatbot and links to a free official guide or open-source repo to start from.">
+<meta property="og:image" content="https://geeksecurity.in/assets/og.png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/vault/vault.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="v-top"><a href="/"><img src="/assets/avatar.jpg" alt="">GeekSecurity</a></div>
+  <header class="v-hero"><span class="tag">Free vault</span><h1>6 AI projects that get you hired (not another chatbot)</h1><p>Six portfolio projects for AI engineer and AI security roles. Each one goes past a basic chatbot and links to a free official guide or open-source repo to start from.</p><div class="v-tools"><button class="btn btn-sm" id="print" type="button">Save as PDF</button></div></header>
+  <h2 class="sh"><span class="tag">Beginner</span></h2><a class="it" href="https://docs.langchain.com/oss/python/langchain/knowledge-base" target="_blank" rel="noopener"><span class="n">01</span><span class="b"><span class="t">Chat with your college PDFs (RAG)</span><span class="w">Load your notes and syllabus PDFs, split and search them, and answer questions that cite the page each answer came from.</span><span class="y">Shows you understand RAG (search first, then answer). Add a rule so each student only sees their own files and it becomes a security project too.</span></span><span class="go" aria-hidden="true">↗</span></a><a class="it" href="https://huggingface.co/docs/transformers/tasks/sequence_classification" target="_blank" rel="noopener"><span class="n">02</span><span class="b"><span class="t">Phishing email classifier</span><span class="w">Fine-tune a small model (DistilBERT) to label emails phishing or safe: follow the guide, swap movie reviews for phishing data.</span><span class="y">Proves you can train, measure accuracy and ship a real security model, not just call an API. Put the accuracy and mistakes in your README.</span></span><span class="go" aria-hidden="true">↗</span></a><h2 class="sh"><span class="tag">Intermediate</span></h2><a class="it" href="https://github.com/NVIDIA-NeMo/Guardrails" target="_blank" rel="noopener"><span class="n">03</span><span class="b"><span class="t">Prompt-injection guardrail</span><span class="w">Put NVIDIA NeMo Guardrails in front of your own LLM app to catch jailbreaks and hidden instructions before they reach the model.</span><span class="y">Shows you can defend an AI app, the core of AI security jobs. Log what got blocked and what slipped through.</span></span><span class="go" aria-hidden="true">↗</span></a><a class="it" href="https://www.promptfoo.dev/docs/getting-started/" target="_blank" rel="noopener"><span class="n">04</span><span class="b"><span class="t">LLM test suite with promptfoo</span><span class="w">Write automatic tests (evals) that check your app's answers across models, then run its red-team scan for security holes.</span><span class="y">Teams want people who test AI like software. A test suite that runs in GitHub Actions on every change stands out on a resume.</span></span><span class="go" aria-hidden="true">↗</span></a><h2 class="sh"><span class="tag">Advanced</span></h2><a class="it" href="https://github.com/NVIDIA/garak" target="_blank" rel="noopener"><span class="n">05</span><span class="b"><span class="t">Red-team an LLM app + report</span><span class="w">Scan your own chatbot (or a local model) with NVIDIA garak for jailbreaks, prompt injection and data leaks, then write a findings report.</span><span class="y">A pentest-style report with severity and fixes is exactly what AI red team roles ask for. Publish it as a PDF in your repo.</span></span><span class="go" aria-hidden="true">↗</span></a><a class="it" href="https://modelcontextprotocol.io/docs/develop/build-server" target="_blank" rel="noopener"><span class="n">06</span><span class="b"><span class="t">Safe AI agent with an MCP server</span><span class="w">Build an MCP server (tools an AI can call), then add a sandbox and an approval step before any risky action runs.</span><span class="y">Agents are where AI security is heading. Showing you limit what an agent can do proves you think like a security engineer.</span></span><span class="go" aria-hidden="true">↗</span></a>
+  <div class="v-box"><h3>More free vaults</h3><p>Interview questions, roadmaps, projects, cheat sheets, cybersecurity and AI security. Join the group so you don't miss the next one.</p>
+    <div class="v-cta"><a class="btn btn-primary" href="https://chat.whatsapp.com/DaO5ZDdUS2FExU4uWKAhH0?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Join the WhatsApp group</a><a class="btn" href="https://t.me/geeksecurity" target="_blank" rel="noopener">Telegram</a><a class="btn" href="https://www.instagram.com/geeksecurity_/" target="_blank" rel="noopener">Follow @geeksecurity_</a></div></div>
+  <p class="v-foot">Made by Naitik Gupta (@geeksecurity_). Links checked Dec 2026. Share this page with a friend who needs it.</p>
+</div>
+<script>
+const all=[...document.querySelectorAll('details.q')];const oa=document.getElementById('open-all');
+if(oa)oa.onclick=ev=>{const open=!all.every(d=>d.open);all.forEach(d=>d.open=open);ev.target.textContent=open?'Close all answers':'Open all answers';};
+document.getElementById('print').onclick=()=>{all.forEach(d=>d.open=true);window.print();};
+</script>
+</body>
+</html>
